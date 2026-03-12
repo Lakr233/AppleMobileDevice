@@ -14,7 +14,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/Lakr233/AppleMobileDeviceLibrary.git", branch: "main")
+        .package(path: "../AppleMobileDeviceLibrary")
     ],
     targets: [
         .target(name: "AppleMobileDevice", dependencies: [
